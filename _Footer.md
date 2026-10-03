@@ -1,1 +1,1 @@
-FOOTER
+(c) 2026 Michael Kugel / SETU
